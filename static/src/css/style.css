@@ -12,7 +12,7 @@ body{
 }
 header {
     background-color: var(--color-neutral-1);
-    padding: 12px 1%;
+    padding: 12px 2%;
     position: sticky;
     top: 0;
     z-index: 1;
@@ -23,7 +23,7 @@ header {
 header .navbar {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
 
@@ -64,10 +64,12 @@ main .hero {
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 90%;
      
 }
 main .hero .container {
     display: flex;
+    width: 100%;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -336,6 +338,9 @@ footer {
         justify-content: center;
         align-items: center;
         width: 100%;
+    }
+    header .navbar ul{
+        display: none;
     }
     
 }
